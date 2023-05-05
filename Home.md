@@ -1,4 +1,3 @@
-Welcome to the AirBnB-Clone wiki!
 store = {
   session: {},
   spots: {
