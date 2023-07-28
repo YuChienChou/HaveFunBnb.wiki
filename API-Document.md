@@ -1,13 +1,9 @@
 <!--!!START SILENT -->
-# AirBnB Clone
+# HaveFunBnb
 <!--!!END -->
 <!--!!ADD -->
-<!-- # `<name of application here>` -->
+<!-- # `HaveFunBnb` -->
 <!--!!END_ADD -->
-
-## Database Schema Design
-<!--!!START SILENT -->
-![airbnb-database-schema]
 
 ## API Documentation
 
